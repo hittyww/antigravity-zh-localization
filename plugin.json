@@ -1,0 +1,14 @@
+{
+  "name": "zh-localization",
+  "displayName": "项目汉化工程闭环",
+  "version": "2.0.0",
+  "homepage": "https://github.com/hittyww/antigravity-zh-localization",
+  "repository": "https://github.com/hittyww/antigravity-zh-localization",
+  "description": "面向开源项目、Web/桌面应用、插件、CLI 与文档的工程化简体中文（zh-CN）本地化 Antigravity 插件，内置零依赖 Node.js 扫描、多格式解析、占位符与术语审计、保序合并写回、文档校验与硬编码提取工具链。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "扫描当前项目的 i18n 结构、文档与硬编码文案，制定简体中文（zh-CN）汉化方案",
+    "为当前仓库补全简体中文语言包，保序写回并执行占位符、术语与盘古之白校验",
+    "对比上游英文更新，自动分片增量补翻并校验 README 与多语言文件"
+  ]
+}

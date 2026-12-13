@@ -1,0 +1,33 @@
+{
+  "name": "antigravity-zh-localization",
+  "version": "2.0.0",
+  "description": "Engineering-grade Simplified Chinese (zh-CN) localization plugin & zero-dependency Node.js CLI toolchain for Google Antigravity.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://github.com/hittyww/antigravity-zh-localization",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hittyww/antigravity-zh-localization.git"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "antigravity",
+    "antigravity-plugin",
+    "agent-skills",
+    "i18n",
+    "l10n",
+    "zh-cn",
+    "localization"
+  ],
+  "scripts": {
+    "test": "node --test test/selftest.mjs",
+    "scan": "node skills/zh-localization/scripts/scan-project.mjs",
+    "audit": "node skills/zh-localization/scripts/audit-l10n.mjs",
+    "audit:md": "node skills/zh-localization/scripts/audit-md.mjs",
+    "diff": "node skills/zh-localization/scripts/diff-sync.mjs",
+    "merge": "node skills/zh-localization/scripts/merge-l10n.mjs",
+    "extract": "node skills/zh-localization/scripts/extract-hardcoded.mjs"
+  }
+}
